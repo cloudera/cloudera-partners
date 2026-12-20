@@ -1,136 +1,230 @@
 = Cloudera Repository for Partners
+:toc: left
+:toclevels: 3
+:icons: font
+:imagesdir: https://raw.githubusercontent.com/cloudera/PartnerResources/main/images
+:url-org: https://github.com/cloudera
+:url-license: https://github.com/cloudera/cloudera-partners/blob/main/LICENSE
+:url-workflow: https://github.com/cloudera/cloudera-partners/actions/workflows/submodules.yml
 
-:imagesdir: https://github.com/cloudera/PartnerResources/blob/main/images
+image:https://img.shields.io/badge/Cloudera-Partners%20Hub-FF6B00?style=for-the-badge[Cloudera Partners Hub]
+image:https://img.shields.io/github/license/cloudera/cloudera-partners?style=for-the-badge[License]
+image:https://img.shields.io/github/actions/workflow/status/cloudera/cloudera-partners/submodules.yml?style=for-the-badge[Submodule workflow]
+image:https://img.shields.io/github/last-commit/cloudera/cloudera-partners?style=for-the-badge[Last updated]
 
-Welcome to the Cloudera Repository for Partners! This repository is designed to provide all the resources, tools, and hands-on labs needed for Cloudera's Data Platform. Below, you'll find detailed descriptions of the folders within this repository, helping you quickly locate the resources you need based on your requirements.
+[.lead]
+Welcome to the Cloudera Repository for Partners! This repository brings together resources, tools, and hands-on labs for Cloudera's Data Platform.
 
-image::RepoDiagram.png[RepoDiagram,700,425]
+Use this guide to find partner enablement materials, set up Cloudera environments, explore individual data services, run end-to-end labs, and automate deployments. The projects are maintained as Git submodules, so you can clone the full collection or initialize only the resources you need.
+
+image::RepoDiagram.png[Cloudera partner repository overview,700,425]
 
 == Folders Overview
 
 === 1. PartnerResources
-*Description:*
-A comprehensive guide tailored for Cloudera partners. This folder contains everything you need to partner with Cloudera, including registration on the partner portal, getting developer licenses, sales and technical accreditations, blogs, and resources.
+
+*Description:* A comprehensive guide tailored for Cloudera partners. Find information about partner portal registration, developer licenses, sales and technical accreditations, blogs, and other resources.
 
 *When to Use:*
 
 - For an overview of Cloudera's partner resources.
-
-- If you're looking for quick access to essential materials to support your journey with Cloudera.
+- When you need quick access to materials supporting your partner journey.
 
 === 2. ClouderaSetup
-*Description:*
-This folder contains automation scripts and documentation for onboarding Cloudera Data Platform on public cloud, including `AWS`, `Azure`, `GCP` and on on-premise platforms like `VMware` and `Openshift`. It simplifies the deployment process and ensures a smooth setup experience.
+
+*Description:* Automation scripts and documentation for onboarding Cloudera Data Platform on public clouds, including `AWS`, `Azure`, and `GCP`, and on-premises platforms such as `VMware` and `OpenShift`. These resources help simplify deployment and workshop setup.
 
 *When to Use:*
 
-- If you need to set up Cloudera on a public cloud or on-premise platform for the first time.
-
-- For reference on lab/workshop setup for cloud onboarding.
+- When setting up Cloudera on a public-cloud or on-premises platform.
+- When preparing an environment for a lab or workshop.
 
 === 3. DataServicesLabs
-*Description:*
-Contains hands-on labs for each of Cloudera's Data Services, including `Cloudera Data Flow`, `Cloudera Data Engineering`, `Cloudera Data Warehouse`, `Cloudera AI` (earlier known as `Cloudera Machine Learning`).
 
-*When to Use:* 
-
-- If you want to learn and explore individual Cloudera Data Services.
-
-- Ideal for gaining practical experience with specific services.
-
-=== 4. EndToEndLabs
-*Description:*
-This folder contains comprehensive, end-to-end labs designed to showcase integrated workflows using multiple Cloudera Data Services. These labs provide a holistic view of data processing, from ingestion and transformation to analysis and visualization, simulating real-world scenarios.
-
-=== 5. PSEAutomation
-*Description:*
-This folder contains automation code developed by the PSE (Partner Solutions Engineering) team. It includes Kubernetes operators, Cloudera setup automation, and other reusable automation frameworks designed to simplify deployment, configuration, and management of Cloudera environments.
+*Description:* Hands-on labs for Cloudera Data Services, including `Cloudera Data Flow`, `Cloudera Data Engineering`, `Cloudera Data Warehouse`, and `Cloudera AI` (formerly Cloudera Machine Learning).
 
 *When to Use:*
 
-- If you're looking to explore how different Cloudera Data Services work together in a unified workflow.
+- When learning or exploring an individual Cloudera Data Service.
+- When you want practical experience with a specific service.
 
-- Ideal for advanced hands-on sessions, workshops, or exploring real-world implementation scenarios.
+=== 4. End2EndLabs
+
+*Description:* Comprehensive, end-to-end labs showcasing integrated workflows across multiple Cloudera Data Services. Explore data processing from ingestion and transformation through analysis and visualization in realistic scenarios.
+
+*When to Use:*
+
+- When you want to understand how multiple Cloudera Data Services work together.
+- For advanced hands-on sessions, workshops, and real-world implementation scenarios.
+
+=== 5. PSEAutomation
+
+*Description:* Automation code developed by the Partner Solutions Engineering (PSE) team, including Kubernetes operators, Cloudera setup automation, and reusable frameworks for deploying, configuring, and managing Cloudera environments.
+
+*When to Use:*
+
+- When automating platform delivery or environment management.
+- When looking for reusable tools and frameworks for repeatable deployments.
 
 == How to Navigate This Repository
 
-=== Determine Your Goal:
-- Looking for Partner Resources? Head to link:https://github.com/cloudera/PartnerResources.git[**PartnerResources**].
-- Setting Up Cloudera? Visit link:https://github.com/cloudera/ClouderaSetup.git[**ClouderaSetup**].
-- Exploring Data Services? Start with link:https://github.com/cloudera/DataServicesLabs.git[**DataServicesLabs**].
-- Need Hands-On Practice? Check out link:https://github.com/cloudera/End2EndLabs.git[**End2EndLabs**].
-- Interested in Automation? Explore link:https://github.com/cloudera/PSEAutomation.git[**PSEAutomation**].
+=== Determine Your Goal
 
-=== Cloning This Repository with Submodules
+- Looking for partner resources? Start with link:{url-org}/PartnerResources[*PartnerResources*].
+- Setting up Cloudera? Visit link:{url-org}/ClouderaSetup[*ClouderaSetup*].
+- Exploring data services? Start with link:{url-org}/DataServicesLabs[*DataServicesLabs*].
+- Need hands-on practice? Check out link:{url-org}/End2EndLabs[*End2EndLabs*].
+- Interested in automation? Explore link:{url-org}/PSEAutomation[*PSEAutomation*].
 
-This repository uses Git *submodules* to manage multiple projects. Depending on your workflow, follow the instructions below:
+=== Choose a Learning Path
 
-==== 1. Clone the entire repository with all submodules
-If you want everything (main repo + all submodules in one go):
+[%header,cols="1,2,3"]
+|===
+| Goal | Recommended resource | Next step
+
+| Become partner-ready
+| PartnerResources
+| Review partner registration, licensing, and accreditation materials.
+
+| Provision a platform
+| ClouderaSetup
+| Select a cloud or on-premises environment and follow its deployment guide.
+
+| Learn one service
+| DataServicesLabs
+| Complete the lab for your target Cloudera Data Service.
+
+| Demonstrate a complete solution
+| End2EndLabs
+| Run an integrated workflow and adapt it to a customer scenario.
+
+| Build repeatable automation
+| PSEAutomation
+| Explore operators and frameworks for consistent environment delivery.
+|===
+
+== Cloning This Repository with Submodules
+
+This repository uses Git *submodules* to bring together multiple projects. Choose the workflow that fits your needs.
+
+=== Clone the Entire Repository with All Submodules
+
+To get the main repository and all submodules in one step:
 
 [source,bash]
 ----
 git clone --recurse-submodules https://github.com/cloudera/cloudera-partners.git
+cd cloudera-partners
 ----
 
-If you already cloned without `--recurse-submodules`, you can fetch submodules with:
+If you already cloned without `--recurse-submodules`, initialize all submodules with:
 
 [source,bash]
 ----
 git submodule update --init --recursive
 ----
 
-==== 2. Clone only a single submodule (folder)
-If you only want to work on a specific submodule without cloning the entire repo:
+=== Clone Only a Single Submodule
 
-[source,bash]
-----
-git clone https://github.com/cloudera/<submodule-repo>.git
-----
-
-Example (replace `<submodule-repo>` with the actual submodule name):
+Each project can also be cloned and used independently. For example:
 
 [source,bash]
 ----
 git clone https://github.com/cloudera/End2EndLabs.git
 ----
 
-==== 3. Clone the main repo, then initialize submodules later
-If you want to start with just the main repo and then pull submodules as needed:
+=== Clone the Main Repository and Initialize Submodules Later
+
+To start with only the main repository and fetch submodules as needed:
 
 [source,bash]
 ----
 git clone https://github.com/cloudera/cloudera-partners.git
 cd cloudera-partners
 
-# Initialize submodules (but don’t fetch yet)
+# Register submodules from the repository configuration
 git submodule init
 
-# Fetch a specific submodule
+# Fetch one submodule
 git submodule update -- End2EndLabs
 
 # Or fetch all submodules
 git submodule update --recursive
 ----
 
-==== Pro tip
-If submodules ever get out of sync, resync them with:
+To initialize only a specific submodule in an existing clone:
+
+[source,bash]
+----
+git submodule update --init End2EndLabs
+----
+
+Replace `End2EndLabs` with any submodule path listed in the resource catalog.
+
+== Keeping Submodules in Sync
+
+Synchronize submodule URLs if their configuration has changed, then initialize or update them:
 
 [source,bash]
 ----
 git submodule sync --recursive
+git submodule update --init --recursive
 ----
 
-=== Read the Documentation:
-Each folder contains detailed documentation to guide you through its content.
+To fetch the latest remote commits for all submodules:
 
-=== Reach Out for Help:
-If you have questions or need assistance, feel free to contact the repository maintainers.
+[source,bash]
+----
+git submodule update --remote --recursive
+----
 
-We hope this repository helps you make the most of Cloudera's offerings. Happy learning and collaboration! 😊
+After updating a submodule, commit its new pointer in the main repository:
 
----
+[source,bash]
+----
+git add <submodule-directory>
+git commit -m "Update <submodule-directory> submodule"
+git push
+----
 
-**Copyright Notice**  
+[NOTE]
+====
+The link:{url-workflow}[submodule update workflow] can refresh submodule pointers when a source repository publishes an update event.
+====
+
+== Repository Structure
+
+[source,text]
+----
+cloudera-partners/
+├── PartnerResources/       # Partner enablement
+├── ClouderaSetup/          # Platform deployment
+├── DataServicesLabs/       # Service-specific labs
+├── End2EndLabs/            # Integrated hands-on labs
+├── PSEAutomation/          # Partner Solutions Engineering automation
+├── .github/workflows/      # Submodule automation
+└── README.adoc             # Repository guide
+----
+
+== Contributing
+
+Contributions to the individual projects are made in their respective submodule repositories. For changes to submodule pointers or shared repository files:
+
+. Create a focused branch.
+. Update or initialize the relevant submodule.
+. Verify the submodule status and links.
+. Open a pull request describing the change.
+
+[source,bash]
+----
+git switch -c update-partner-resources
+git submodule update --remote PartnerResources
+git add PartnerResources
+git commit -m "Update PartnerResources submodule"
+----
+
+== License
+
+The repository is licensed under the link:{url-license}[Apache License 2.0].
+
 All material is Copyright (c) 2020-2025 Cloudera, Inc. unless stated otherwise.
-
