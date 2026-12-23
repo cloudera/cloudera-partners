@@ -1,0 +1,14 @@
+flowchart TB
+    Partner["PartnerResources"]
+    Setup["ClouderaSetup"]
+    Cloud["Public cloud"]
+    OnPrem["On-premises"]
+    AwC["Cloudera Anywhere Cloud"]
+    Automation["PSEAutomation"]
+    Services["DataServicesLabs"]
+    EndToEnd["End2EndLabs"]
+
+    Partner --> Setup
+    Setup --> Cloud & OnPrem & AwC
+    Cloud & OnPrem & AwC --> Automation
+    Automation --> Services & EndToEnd

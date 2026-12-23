@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title description">
+  <title id="title">Cloudera partner journey</title>
+  <desc id="description">A suggested journey from partner resources through setup and automation, with public cloud, on-premises and Anywhere Cloud options, then data services or end-to-end labs.</desc>
+  <rect width="1600" height="1050" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#7c8c9d"/>
+    </marker>
+    <style>
+      .line { fill: none; stroke: #7c8c9d; stroke-width: 3; }
+      .stage { fill: #fff3e9; stroke: #d65b19; stroke-width: 2.5; }
+      .environment { fill: #eaf3fb; stroke: #527b9f; stroke-width: 2.5; }
+      .heading { font: 700 25px Arial, sans-serif; fill: #202c38; text-anchor: middle; }
+      .subheading { font: 400 19px Arial, sans-serif; fill: #405466; text-anchor: middle; }
+      .note-title { font: 700 16px Arial, sans-serif; letter-spacing: 1.5px; fill: #a53d0c; }
+      .note { font: 400 22px Arial, sans-serif; fill: #35485a; }
+    </style>
+  </defs>
+
+  <path class="line" d="M450 145 V206" marker-end="url(#arrow)"/>
+  <path class="line" d="M450 329 V367 M160 367 H740"/>
+  <path class="line" d="M160 367 V400" marker-end="url(#arrow)"/>
+  <path class="line" d="M450 367 V400" marker-end="url(#arrow)"/>
+  <path class="line" d="M740 367 V400" marker-end="url(#arrow)"/>
+  <path class="line" d="M160 500 V555 H450 M450 500 V612 M740 500 V555 H450"/>
+  <path class="line" d="M450 612 V638" marker-end="url(#arrow)"/>
+  <path class="line" d="M450 742 V788 M255 788 H645"/>
+  <path class="line" d="M255 788 V821" marker-end="url(#arrow)"/>
+  <path class="line" d="M645 788 V821" marker-end="url(#arrow)"/>
+
+  <rect class="stage" x="290" y="35" width="320" height="110" rx="18"/>
+  <text class="heading" x="450" y="98">PartnerResources</text>
+  <text class="note-title" x="980" y="69">GET PARTNER-READY</text>
+  <text class="note" x="980" y="104">Register, access developer licenses, and explore</text>
+  <text class="note" x="980" y="137">sales and technical accreditations.</text>
+
+  <rect class="stage" x="290" y="211" width="320" height="118" rx="18"/>
+  <text class="heading" x="450" y="281">ClouderaSetup</text>
+  <text class="note-title" x="980" y="240">PREPARE YOUR ENVIRONMENT</text>
+  <text class="note" x="980" y="275">Find cloud and on-premises deployment guides.</text>
+  <text class="note" x="980" y="308">For AwC, see PSEAutomation below.</text>
+
+  <rect class="environment" x="35" y="405" width="250" height="95" rx="16"/>
+  <text class="heading" x="160" y="443">PUBLIC CLOUD</text>
+  <text class="subheading" x="160" y="475">AWS · Azure · GCP</text>
+  <rect class="environment" x="325" y="405" width="250" height="95" rx="16"/>
+  <text class="heading" x="450" y="443">ON-PREMISES</text>
+  <text class="subheading" x="450" y="475">ECS · OpenShift</text>
+  <rect class="environment" x="615" y="405" width="250" height="95" rx="16"/>
+  <text class="heading" x="740" y="443">ANYWHERE CLOUD</text>
+  <text class="subheading" x="740" y="475">Hybrid data and AI</text>
+  <text class="note-title" x="980" y="433">CHOOSE YOUR PATH</text>
+  <text class="note" x="980" y="468">Choose cloud, ECS or OpenShift on-premises,</text>
+  <text class="note" x="980" y="501">or AwC. VMware is an infrastructure option.</text>
+
+  <rect class="stage" x="290" y="643" width="320" height="99" rx="18"/>
+  <text class="heading" x="450" y="702">PSEAutomation</text>
+  <text class="note-title" x="980" y="674">AUTOMATE YOUR SETUP</text>
+  <text class="note" x="980" y="709">Automate cloud and on-premises deployments,</text>
+  <text class="note" x="980" y="742">validate clusters and run TPC-DS tests; explore</text>
+  <text class="note" x="980" y="775">operators and AwC infrastructure prerequisites.</text>
+
+  <rect class="stage" x="100" y="826" width="310" height="110" rx="18"/>
+  <text class="heading" x="255" y="873">DataServicesLabs</text>
+  <text class="subheading" x="255" y="907">Individual services</text>
+  <rect class="stage" x="490" y="826" width="310" height="110" rx="18"/>
+  <text class="heading" x="645" y="873">End2EndLabs</text>
+  <text class="subheading" x="645" y="907">Integrated workflows</text>
+  <text class="note-title" x="980" y="859">EXPLORE THE LABS</text>
+  <text class="note" x="980" y="894">Build practical skills with DataServicesLabs or</text>
+  <text class="note" x="980" y="927">try Project Axon for an AwC end-to-end example.</text>
+</svg>

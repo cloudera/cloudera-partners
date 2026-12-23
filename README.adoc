@@ -2,7 +2,6 @@
 :toc: left
 :toclevels: 3
 :icons: font
-:imagesdir: https://raw.githubusercontent.com/cloudera/PartnerResources/main/images
 :url-org: https://github.com/cloudera
 :url-license: https://github.com/cloudera/cloudera-partners/blob/main/LICENSE
 :url-workflow: https://github.com/cloudera/cloudera-partners/actions/workflows/submodules.yml
@@ -13,11 +12,15 @@ image:https://img.shields.io/github/actions/workflow/status/cloudera/cloudera-pa
 image:https://img.shields.io/github/last-commit/cloudera/cloudera-partners?style=for-the-badge[Last updated]
 
 [.lead]
-Welcome to the Cloudera Repository for Partners! This repository brings together resources, tools, and hands-on labs for Cloudera's Data Platform.
+Welcome to the Cloudera Repository for Partners! This repository brings together resources, tools, automation, and hands-on labs for Cloudera's Data Platform and Cloudera Anywhere Cloud (AwC).
 
-Use this guide to find partner enablement materials, set up Cloudera environments, explore individual data services, run end-to-end labs, and automate deployments. The projects are maintained as Git submodules, so you can clone the full collection or initialize only the resources you need.
+Use this guide to find partner enablement materials, set up cloud and on-premises environments, explore AwC and individual data services, run end-to-end labs, and automate deployments. The projects are maintained as Git submodules, so you can clone the full collection or initialize only the resources you need.
 
-image::RepoDiagram.png[Cloudera partner repository overview,700,425]
+== Your Journey Through the Repository
+
+Start with partner resources, choose your environment, then explore the relevant setup, automation, and lab resources. The diagram is a suggested path, not a required sequence; use the resources that fit your needs.
+
+image::docs/images/cloudera-partner-journey-v2.svg[Suggested partner journey from enablement to deployment and hands-on labs]
 
 == Folders Overview
 
@@ -32,7 +35,7 @@ image::RepoDiagram.png[Cloudera partner repository overview,700,425]
 
 === 2. ClouderaSetup
 
-*Description:* Automation scripts and documentation for onboarding Cloudera Data Platform on public clouds, including `AWS`, `Azure`, and `GCP`, and on-premises platforms such as `VMware` and `OpenShift`. These resources help simplify deployment and workshop setup.
+*Description:* Automation scripts and documentation for onboarding Cloudera Data Platform on public clouds, including `AWS`, `Azure`, and `GCP`, and on-premises deployment form factors such as `ECS` and `OpenShift`. On-premises infrastructure may include virtualization platforms such as `VMware`. These resources help simplify deployment and workshop setup.
 
 *When to Use:*
 
@@ -50,7 +53,7 @@ image::RepoDiagram.png[Cloudera partner repository overview,700,425]
 
 === 4. End2EndLabs
 
-*Description:* Comprehensive, end-to-end labs showcasing integrated workflows across multiple Cloudera Data Services. Explore data processing from ingestion and transformation through analysis and visualization in realistic scenarios.
+*Description:* Comprehensive, end-to-end labs showcasing integrated workflows across multiple Cloudera Data Services. Explore data processing from ingestion and transformation through analysis and visualization in realistic scenarios, including link:{url-org}/End2EndLabs/blob/main/Project-Axon/AWC/README.md[Project Axon on AwC].
 
 *When to Use:*
 
@@ -59,12 +62,14 @@ image::RepoDiagram.png[Cloudera partner repository overview,700,425]
 
 === 5. PSEAutomation
 
-*Description:* Automation code developed by the Partner Solutions Engineering (PSE) team, including Kubernetes operators, Cloudera setup automation, and reusable frameworks for deploying, configuring, and managing Cloudera environments.
+*Description:* Automation developed by the Partner Solutions Engineering (PSE) team for cloud and on-premises infrastructure and deployments. The repository includes AWS and Azure workshop provisioners, Kubernetes operators, cluster validation, TPC-DS and Terasuite performance testing, participant onboarding automation, and reusable utilities. Its link:{url-org}/PSEAutomation/blob/main/AWC/README.md[AwC resources] also cover architecture, cloud prerequisites, and end-to-end use cases.
 
 *When to Use:*
 
-- When automating platform delivery or environment management.
-- When looking for reusable tools and frameworks for repeatable deployments.
+- When automating cloud or on-premises platform delivery and environment management.
+- When validating clusters or running TPC-DS and Terasuite performance tests.
+- When looking for Kubernetes operators, workshop provisioners, and reusable automation.
+- When exploring AwC prerequisites and examples. The prerequisite projects prepare cloud infrastructure; they do not install AwC itself.
 
 == How to Navigate This Repository
 
@@ -75,6 +80,7 @@ image::RepoDiagram.png[Cloudera partner repository overview,700,425]
 - Exploring data services? Start with link:{url-org}/DataServicesLabs[*DataServicesLabs*].
 - Need hands-on practice? Check out link:{url-org}/End2EndLabs[*End2EndLabs*].
 - Interested in automation? Explore link:{url-org}/PSEAutomation[*PSEAutomation*].
+- Working with AwC? Start with the link:{url-org}/PSEAutomation/blob/main/AWC/README.md[*AwC resources*] and try the link:{url-org}/End2EndLabs/blob/main/Project-Axon/AWC/README.md[*Project Axon AwC lab*].
 
 === Choose a Learning Path
 
@@ -90,6 +96,10 @@ image::RepoDiagram.png[Cloudera partner repository overview,700,425]
 | ClouderaSetup
 | Select a cloud or on-premises environment and follow its deployment guide.
 
+| Explore AwC
+| PSEAutomation and End2EndLabs
+| Review AwC prerequisites and try the Project Axon lab.
+
 | Learn one service
 | DataServicesLabs
 | Complete the lab for your target Cloudera Data Service.
@@ -100,7 +110,7 @@ image::RepoDiagram.png[Cloudera partner repository overview,700,425]
 
 | Build repeatable automation
 | PSEAutomation
-| Explore operators and frameworks for consistent environment delivery.
+| Explore deployment automation, cluster validation, TPC-DS testing, and operators.
 |===
 
 == Cloning This Repository with Submodules
@@ -201,8 +211,9 @@ cloudera-partners/
 ├── ClouderaSetup/          # Platform deployment
 ├── DataServicesLabs/       # Service-specific labs
 ├── End2EndLabs/            # Integrated hands-on labs
-├── PSEAutomation/          # Partner Solutions Engineering automation
+├── PSEAutomation/          # Partner Solutions Engineering automation and AwC resources
 ├── .github/workflows/      # Submodule automation
+├── docs/images/            # Journey diagram assets
 └── README.adoc             # Repository guide
 ----
 
@@ -227,4 +238,4 @@ git commit -m "Update PartnerResources submodule"
 
 The repository is licensed under the link:{url-license}[Apache License 2.0].
 
-All material is Copyright (c) 2020-2025 Cloudera, Inc. unless stated otherwise.
+All material is Copyright (c) 2020-2026 Cloudera, Inc. unless stated otherwise.
